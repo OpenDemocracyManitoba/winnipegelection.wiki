@@ -27,11 +27,11 @@
 
 `output=rss` - atom also possible
 
-num=50 - Number of results 1 to 100.
+`num=50` - Number of results 1 to 100.
 
 To be removed as they only work with `as_drrb=b`:
 
-* as_maxm=3 - Only the last three months (1 - 12)
-* as_mind=25
-* as_minm=2
-* as_maxd=27
+* `as_maxm=3` - Only the last three months (1 - 12)
+* `as_mind=25` - Minimum day
+* `as_minm=2` - Max month
+* `as_maxd=27` - Max day
