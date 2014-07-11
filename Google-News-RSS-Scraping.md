@@ -35,3 +35,7 @@ To be removed as they only work with `as_drrb=b`:
 * `as_mind=25` - Minimum day
 * `as_minm=2` - Max month
 * `as_maxd=27` - Max day
+
+## New Simplified Search Query
+
+http://news.google.ca/news?pz=1&cf=all&ned=ca&hl=en&as_drrb=q&as_qdr=a&scoring=r&output=rss&num=50&q="Candidate Name"
