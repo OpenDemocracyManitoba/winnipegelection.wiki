@@ -6,32 +6,32 @@
 
 ## Google News GET Parameters
 
-pz=1 - Unknown
+`pz=1` - Unknown
 
-cf=all - Retrieve all content (deprecated) Was in the url twice.
+`cf=all` - Retrieve all content (deprecated) Was in the url twice.
 
-ned=ca - restrict to Canadian edition
+`ned=ca` - restrict to Canadian edition
 
-hl=en - language is english
+`hl=en` - language is english
 
-q= - the actual search query. We append 'location:manitoba' to all queries.
+`q=` - the actual search query. We append 'location:manitoba' to all queries.
 
-as_drrb=q - Retrieves articles added at (as_qdr=a) any time.
+`as_drrb=q` - Retrieves articles added at any time when used with `as_qdr=a`.
 
-scoring=r - sorts search results. Default: "r". Alias: "as_scoring"
+`scoring=r` - sorts search results. Default: "r". Alias: "as_scoring"
 
-* "r" by relevance 
-* "n" by date (newest first) (We use to use n. It stopped working.)
-* "d" by date (newest first) with duplicates
-* "o" by date (oldest first)
+* `r` by relevance 
+* `n` by date (newest first) (We use to use n. It stopped working.)
+* `d` by date (newest first) with duplicates
+* `o` by date (oldest first)
 
-output=rss - atom also possible
+`output=rss` - atom also possible
 
 num=50 - Number of results 1 to 100.
 
-To be removed as they only work with as_drrb=b:
+To be removed as they only work with `as_drrb=b`:
 
-as_maxm=3 - Only the last three months (1 - 12)  
-as_mind=25  
-as_minm=2  
-as_maxd=27
+* as_maxm=3 - Only the last three months (1 - 12)
+* as_mind=25
+* as_minm=2
+* as_maxd=27
