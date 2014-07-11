@@ -14,7 +14,7 @@
 
 `hl=en` - language is english
 
-`q=` - the actual search query. We append 'location:manitoba' to all queries.
+`q=` - the actual search query. We append 'location:winnipeg' to all queries to search source location of news.
 
 `as_drrb=q` - Retrieves articles added at any time when used with `as_qdr=a`.
 
