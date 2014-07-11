@@ -1,4 +1,4 @@
-## Current Search URL String
+## ManitobaElection.ca Search URL String
 
     'http://news.google.ca/news?pz=1&cf=all&ned=ca&hl=en&as_maxm=3&q=' +
     '"Candidate Name" location:winnipeg' +
@@ -18,19 +18,20 @@ q= - the actual search query. We append 'location:manitoba' to all queries.
 
 as_drrb=q - Retrieves articles added at (as_qdr=a) any time.
 
+scoring=r - sorts search results. Default: "r". Alias: "as_scoring"
+
+* "r" by relevance 
+* "n" by date (newest first) (We use to use n. It stopped working.)
+* "d" by date (newest first) with duplicates
+* "o" by date (oldest first)
+
+output=rss - atom also possible
+
+num=50 - Number of results 1 to 100.
+
 To be removed as they only work with as_drrb=b:
 
 as_maxm=3 - Only the last three months (1 - 12)  
 as_mind=25  
 as_minm=2  
 as_maxd=27
-
-scoring=r - sorts search results. Default: "r". Alias: "as_scoring"
-  "r" by relevance 
-  "n" by date (newest first) (We use to use n. It stopped working.)
-  "d" by date (newest first) with duplicates
-  "o" by date (oldest first)
-
-output=rss - atom also possible
-
-num=50 - Number of results 1 to 100.
