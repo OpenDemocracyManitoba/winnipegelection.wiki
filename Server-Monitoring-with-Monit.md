@@ -45,6 +45,8 @@ This is an example `/etc/monit/monitrc` with the following enabled:
 * Process monitoring for Nginx and Postgres
 * Gmail Servers for Email Alerts
 
+The file:
+
     set daemon 120			# check services at 2 minute intervals
     
     set logfile /var/log/monit.log
