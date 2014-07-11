@@ -38,4 +38,5 @@ To be removed as they only work with `as_drrb=b`:
 
 ## New Simplified Search Query
 
-    http://news.google.ca/news?pz=1&cf=all&ned=ca&hl=en&as_drrb=q&as_qdr=a&scoring=r&output=rss&num=50&q="Candidate Name"
+    'http://news.google.ca/news?pz=1&cf=all&ned=ca&hl=en&as_drrb=q&as_qdr=a' +
+    '&scoring=r&output=rss&num=50&q="Candidate Name"'
