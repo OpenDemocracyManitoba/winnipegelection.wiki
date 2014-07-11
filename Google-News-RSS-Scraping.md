@@ -67,4 +67,4 @@ If a candidate has more than one name used by the media we can use the boolean `
 
 Restricting source location using `as_nloc` or `location:winnipeg` does not work anymore in RSS based results, leading to lots of false positives.
 
-There is also a `geo=winnipeg` question possibility, but it may result in the loss of some valid articles. More research is required to see which articles the `geo` flag is dropping.
+There is also a `geo=winnipeg` query option, but it may result in the loss of some valid articles. More research is required to see which valid articles the `geo` flag is dropping.
