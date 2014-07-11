@@ -8,22 +8,21 @@
 
 pz=1 - Unknown
 
-cf=all - Retrieve all content (deprecated) Was in the url twice?
+cf=all - Retrieve all content (deprecated) Was in the url twice.
 
-ned=ca - restrict to canadian edition
+ned=ca - restrict to Canadian edition
 
 hl=en - language is english
 
 q= - the actual search query. We append 'location:manitoba' to all queries.
 
-as_drrb=q - Retrieves articles added at...
+as_drrb=q - Retrieves articles added at (as_qdr=a) any time.
 
-  as_qdr=a - ...any time.
+To be removed as they only work with as_drrb=b:
 
-// Do we need these? Should only be used with as_drrb=b?
-as_maxm=3 - Only the last three months (1 - 12)
-as_mind=25 
-as_minm=2
+as_maxm=3 - Only the last three months (1 - 12)  
+as_mind=25  
+as_minm=2  
 as_maxd=27
 
 scoring=r - sorts search results. Default: "r". Alias: "as_scoring"
