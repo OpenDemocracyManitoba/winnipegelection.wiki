@@ -36,7 +36,7 @@
 
 ### Example Monit Config File
 
-This is an example `/etc/monit/monitrc` with the following enabled:
+This is an example Monit configuration with the following enabled:
 
 * "Site is live" monitoring.
 * HD monitoring. Warning at 80% full. 
@@ -45,8 +45,11 @@ This is an example `/etc/monit/monitrc` with the following enabled:
 * Process monitoring for Nginx and Postgres
 * Gmail Servers for Email Alerts
 
-The file:
+The example `/etc/monit/monitrc`:
 
+    # Monit config file with comments removed for clarity
+    
+    # Default values from /etc/monit/monitrc:    
     set daemon 120			# check services at 2 minute intervals
     
     set logfile /var/log/monit.log
