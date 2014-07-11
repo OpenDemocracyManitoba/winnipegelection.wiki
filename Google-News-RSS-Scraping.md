@@ -57,4 +57,4 @@ To be removed as they only work with `as_drrb=b`:
 
 `num=50` - Number of results 1 to 100.
 
-`as_nloc=winnipeg` - This is supposed to restrict the source location of the news. It's supposed to be the same as using location:winnipeg in the `q`. *Neither ways of restricting source location work anymore, leading to lots of false positives.*
+`as_nloc=winnipeg` - This is supposed to restrict the source location of the news. It's supposed to be the same as using location:winnipeg in the `q`. **Neither ways of restricting source location work anymore, leading to lots of false positives.**
