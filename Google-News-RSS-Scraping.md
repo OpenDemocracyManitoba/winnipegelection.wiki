@@ -57,4 +57,12 @@ To be removed as they only work with `as_drrb=b`:
 
 `num=50` - Number of results 1 to 100.
 
-`as_nloc=winnipeg` - Restrict the source location of the news. Equivalent to appending location:winnipeg to the `q` vaule. **Restricting source location does not work in RSS based results anymore, leading to lots of false positives.**
+`as_nloc=winnipeg` - Restrict the source location of the news. Equivalent to appending location:winnipeg to the `q` vaule. 
+
+### Candidates with multiple names.
+
+If a candidate has more than one name used by the media we can use the boolean `OR` operator in the `q` search value. This will mean adding another column to the people name.
+
+### Restricting Source Location Doesn't Work
+
+**Restricting source location using `as_nloc` or `location:winnipeg` does not work anymore in RSS based results, leading to lots of false positives.**
