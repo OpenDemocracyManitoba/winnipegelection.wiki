@@ -4,7 +4,7 @@
     '"Candidate Name" location:winnipeg' +
     '&as_qdr=a&as_drrb=q&as_mind=25&as_minm=2&cf=all&as_maxd=27&scoring=r&output=rss&num=50'
 
-## Google News GET Parameters
+## GET Parameters Used
 
 `pz=1` - Unknown
 
@@ -38,5 +38,23 @@ To be removed as they only work with `as_drrb=b`:
 
 ## New Simplified Search Query
 
-    'http://news.google.ca/news?pz=1&cf=all&ned=ca&hl=en&as_drrb=q&as_qdr=a' +
+    'http://news.google.ca/news?ned=ca&hl=en&as_drrb=q&as_qdr=a&as_nloc=winnipeg' +
     '&scoring=r&output=rss&num=50&q="Candidate Name"'
+
+## New GET Parameters Used
+
+`ned=ca` - restrict to Canadian edition
+
+`hl=en` - language is english
+
+`q=` - the actual search query. We append 'location:manitoba' to all queries.
+
+`as_drrb=q` - Retrieves articles added at any time when used with `as_qdr=a`.
+
+`scoring=r` - sorts search results. Default: "r" which is by relevance.
+
+`output=rss` - atom also possible
+
+`num=50` - Number of results 1 to 100.
+
+`as_nloc=winnipeg` - This is supposed to restrict the source location of the news. It's supposed to be the same as using location:winnipeg in the `q`. *Neither ways of restricting source location work anymore, leading to lots of false positives.*
