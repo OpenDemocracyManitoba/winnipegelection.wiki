@@ -71,6 +71,8 @@ There is also a `geo=winnipeg` query option, but it may result in the loss of so
 
 ## Search for "Harvey Smith" with `geo=winnipeg`
 
+[Link to query](http://news.google.ca/news?ned=ca&hl=en&as_drrb=q&as_qdr=a&as_nloc=winnipeg&scoring=r&output=rss&num=50&q="Harvey%20Smith"&geo=winnipeg).
+
 * Audit aftermath - Winnipeg Free Press
 * Consultants defend report under grilling - Winnipeg Free Press
 * City to province: review audit - Winnipeg Free Press
@@ -90,6 +92,8 @@ There is also a `geo=winnipeg` query option, but it may result in the loss of so
 * Candidates register to run for city council - Winnipeg Free Press
 
 ## Search for "Harvey Smith" without `geo=winnipeg`
+
+[Link to query](http://news.google.ca/news?ned=ca&hl=en&as_drrb=q&as_qdr=a&as_nloc=winnipeg&scoring=r&output=rss&num=50&q="Harvey%20Smith").
 
 * Audit aftermath - Winnipeg Free Press
 * Dishonored 2 Rumors Suggest New Protagonist, Time Setting - SegmentNext
