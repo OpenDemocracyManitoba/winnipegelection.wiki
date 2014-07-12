@@ -69,7 +69,7 @@ Restricting source location using `as_nloc` or `location:winnipeg` does not work
 
 There is also a `geo=winnipeg` query option, but it may result in the loss of some valid articles. More research is required to see which valid articles the `geo` flag is dropping.
 
-## Geo Titles
+## Search for "Harvey Smith" with `geo=winnipeg`
 
 * Audit aftermath - Winnipeg Free Press
 * Consultants defend report under grilling - Winnipeg Free Press
@@ -81,7 +81,7 @@ There is also a `geo=winnipeg` query option, but it may result in the loss of so
 * Council votes no to rapid transit referendum - Winnipeg Sun
 * Council votes to reform EPC selection - Winnipeg Free Press
 
-##Only in Geo
+## Only in `geo=winnipeg` Results
 
 * Consultants defend report under grilling - Winnipeg Free Press
 * City to province: review audit - Winnipeg Free Press
@@ -89,7 +89,7 @@ There is also a `geo=winnipeg` query option, but it may result in the loss of so
 * Gloves off over city hall audit - Winnipeg Free Press
 * Candidates register to run for city council - Winnipeg Free Press
 
-## No Geo Titles
+## Search for "Harvey Smith" without `geo=winnipeg`
 
 * Audit aftermath - Winnipeg Free Press
 * Dishonored 2 Rumors Suggest New Protagonist, Time Setting - SegmentNext
@@ -121,7 +121,7 @@ There is also a `geo=winnipeg` query option, but it may result in the loss of so
 * Kolejne plotki o Dishonored 2 - gram.pl
 * Dishonored 2: un insider svela numerosi dettagli - Games.it
 
-##Only in No Geo
+##Only in Non-`geo=winnipeg` Results
 
 * Dishonored 2 Rumors Suggest New Protagonist, Time Setting - SegmentNext
 * Top 25 Xbox 360 Games - Game Informer
