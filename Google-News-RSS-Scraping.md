@@ -68,3 +68,77 @@ If a candidate has more than one name used by the media we can use the boolean `
 Restricting source location using `as_nloc` or `location:winnipeg` does not work anymore in RSS based results, leading to lots of false positives.
 
 There is also a `geo=winnipeg` query option, but it may result in the loss of some valid articles. More research is required to see which valid articles the `geo` flag is dropping.
+
+## Geo Titles
+* Audit aftermath - Winnipeg Free Press
+* Consultants defend report under grilling - Winnipeg Free Press
+* City to province: review audit - Winnipeg Free Press
+* Katz's plan to revamp EPC passes - Winnipeg Sun
+* Gloves off over city hall audit - Winnipeg Free Press
+* Candidates register to run for city council - Winnipeg Free Press
+* A change gonna come to Winnipeg city council - Winnipeg Sun
+* Council votes no to rapid transit referendum - Winnipeg Sun
+* Council votes to reform EPC selection - Winnipeg Free Press
+
+##Only in Geo
+* Consultants defend report under grilling - Winnipeg Free Press
+* City to province: review audit - Winnipeg Free Press
+* Katz's plan to revamp EPC passes - Winnipeg Sun
+* Gloves off over city hall audit - Winnipeg Free Press
+* Candidates register to run for city council - Winnipeg Free Press
+## No Geo Titles
+* Audit aftermath - Winnipeg Free Press
+* Dishonored 2 Rumors Suggest New Protagonist, Time Setting - SegmentNext
+* Top 25 Xbox 360 Games - Game Informer
+* Council to send real estate audit to Manitoba Justice for review - MetroNews Canada
+* Auditors stand by methods - Winnipeg Sun
+* Possible Dishonored 2 Details Leaked, New Setting and Main Character Hinted At - Only Single Player
+* Long awaited real estate audit lands at city hall - CTV News
+* Dishonored 2 Details Revealed By Insider - NowGamer
+* Shaktoolik “takes own fate” to protect community, buy time from relocation - Ktoo
+* Council votes no to rapid transit referendum - Winnipeg Sun
+* Council candidates begin to register - Winnipeg Sun
+* Shaktoolik “Takes Own Fate” To Protect Community, Buying Time From Relocation - Knom (blog)
+* A Locavore Meat Market Expands to Shelburne - Seven Days
+* Daybook: Recent births in the Jackson County area - The Jackson Citizen Patriot
+* A change gonna come to Winnipeg city council - Winnipeg Sun
+* City Councillors Get a Say on EPC Appointees - ChrisD.ca
+* Pittsburgh Passion GameDay: Battle Of The Unbeatens In Playoff Matchup - City of Champions
+* Council votes to reform EPC selection - Winnipeg Free Press
+* Milestone: PEO raises $1300 - Sequim Gazette
+* A Day Away at Ladew Topiary Gardens - Reading Eagle
+* Blogging Alzheimers - New Jersey Jewish Standard (blog)
+* Judge orders mediation for feuding Duncanville officials - Dallas Morning News
+* County to feature four House races and one primary - Addison County Independent
+* Success for Duffin - Glasgow South and Eastwood Extra
+* Relay Teams Fall Short On Day Two Of NCAA Championships - Notre Dame Official Athletic Site
+* Dishonored II: Darkness of Tyvia - De nouvelles rumeurs sur le jeu - GAMERGEN
+* Dishonored 2: Darkness of Tyvia - Angeblich neue Details geleakt - GameZone
+* Kolejne plotki o Dishonored 2 - gram.pl
+* Dishonored 2: un insider svela numerosi dettagli - Games.it
+##Only in No Geo
+* Dishonored 2 Rumors Suggest New Protagonist, Time Setting - SegmentNext
+* Top 25 Xbox 360 Games - Game Informer
+* Council to send real estate audit to Manitoba Justice for review - MetroNews Canada
+* Auditors stand by methods - Winnipeg Sun
+* Possible Dishonored 2 Details Leaked, New Setting and Main Character Hinted At - Only Single Player
+* Long awaited real estate audit lands at city hall - CTV News
+* Dishonored 2 Details Revealed By Insider - NowGamer
+* Shaktoolik “takes own fate” to protect community, buy time from relocation - Ktoo
+* Council candidates begin to register - Winnipeg Sun
+* Shaktoolik “Takes Own Fate” To Protect Community, Buying Time From Relocation - Knom (blog)
+* A Locavore Meat Market Expands to Shelburne - Seven Days
+* Daybook: Recent births in the Jackson County area - The Jackson Citizen Patriot
+* City Councillors Get a Say on EPC Appointees - ChrisD.ca
+* Pittsburgh Passion GameDay: Battle Of The Unbeatens In Playoff Matchup - City of Champions
+* Milestone: PEO raises $1300 - Sequim Gazette
+* A Day Away at Ladew Topiary Gardens - Reading Eagle
+* Blogging Alzheimers - New Jersey Jewish Standard (blog)
+* Judge orders mediation for feuding Duncanville officials - Dallas Morning News
+* County to feature four House races and one primary - Addison County Independent
+* Success for Duffin - Glasgow South and Eastwood Extra
+* Relay Teams Fall Short On Day Two Of NCAA Championships - Notre Dame Official Athletic Site
+* Dishonored II: Darkness of Tyvia - De nouvelles rumeurs sur le jeu - GAMERGEN
+* Dishonored 2: Darkness of Tyvia - Angeblich neue Details geleakt - GameZone
+* Kolejne plotki o Dishonored 2 - gram.pl
+* Dishonored 2: un insider svela numerosi dettagli - Games.it
