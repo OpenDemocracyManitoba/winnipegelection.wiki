@@ -125,17 +125,17 @@ There is also a `geo=winnipeg` query option, but it may result in the loss of so
 
 * Dishonored 2 Rumors Suggest New Protagonist, Time Setting - SegmentNext
 * Top 25 Xbox 360 Games - Game Informer
-* Council to send real estate audit to Manitoba Justice for review - MetroNews Canada
-* Auditors stand by methods - Winnipeg Sun
+* *Council to send real estate audit to Manitoba Justice for review - MetroNews Canada*
+* *Auditors stand by methods - Winnipeg Sun*
 * Possible Dishonored 2 Details Leaked, New Setting and Main Character Hinted At - Only Single Player
-* Long awaited real estate audit lands at city hall - CTV News
+* *Long awaited real estate audit lands at city hall - CTV News*
 * Dishonored 2 Details Revealed By Insider - NowGamer
 * Shaktoolik “takes own fate” to protect community, buy time from relocation - Ktoo
-* Council candidates begin to register - Winnipeg Sun
+* *Council candidates begin to register - Winnipeg Sun*
 * Shaktoolik “Takes Own Fate” To Protect Community, Buying Time From Relocation - Knom (blog)
 * A Locavore Meat Market Expands to Shelburne - Seven Days
 * Daybook: Recent births in the Jackson County area - The Jackson Citizen Patriot
-* City Councillors Get a Say on EPC Appointees - ChrisD.ca
+* *City Councillors Get a Say on EPC Appointees - ChrisD.ca*
 * Pittsburgh Passion GameDay: Battle Of The Unbeatens In Playoff Matchup - City of Champions
 * Milestone: PEO raises $1300 - Sequim Gazette
 * A Day Away at Ladew Topiary Gardens - Reading Eagle
