@@ -69,6 +69,16 @@ Restricting source location using `as_nloc` or `location:winnipeg` does not work
 
 There is also a `geo=winnipeg` query option, but it may result in the loss of some valid articles. More research is required to see which valid articles the `geo` flag is dropping.
 
+## Geo Parameter Investigation 
+
+I ran a query for Harvey Smith [with](http://news.google.ca/news?ned=ca&hl=en&as_drrb=q&as_qdr=a&as_nloc=winnipeg&scoring=r&output=rss&num=50&q="Harvey%20Smith"&geo=winnipeg) and [without](http://news.google.ca/news?ned=ca&hl=en&as_drrb=q&as_qdr=a&as_nloc=winnipeg&scoring=r&output=rss&num=50&q="Harvey%20Smith") the query parameter "geo" being set to "winnipeg". 
+
+Note that the "geo" query has no false positives, and includes five articles missed by the "no-geo" query. Even though the "no-geo" query was full of false positives it actually found five valid articles missed by the "geo" query! 
+
+Looks like the geo results are only Freep and Wpg Sun. The non-geo query has results from the Metro, ChrisD and CTV in addition to Freep and Sun.
+
+[Ruby script and RSS files used to investigate](https://gist.github.com/stungeye/6094bbc8974fa1673a8b).
+
 ## Search for "Harvey Smith" with `geo=winnipeg`
 
 [Link to query](http://news.google.ca/news?ned=ca&hl=en&as_drrb=q&as_qdr=a&as_nloc=winnipeg&scoring=r&output=rss&num=50&q="Harvey%20Smith"&geo=winnipeg).
