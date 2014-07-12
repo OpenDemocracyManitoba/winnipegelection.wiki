@@ -79,7 +79,7 @@ Looks like the geo results are only Freep and Wpg Sun. The non-geo query has res
 
 [Ruby script and RSS files used to investigate](https://gist.github.com/stungeye/6094bbc8974fa1673a8b).
 
-## Search for "Harvey Smith" with `geo=winnipeg`
+### Search for "Harvey Smith" with `geo=winnipeg`
 
 [Link to query](http://news.google.ca/news?ned=ca&hl=en&as_drrb=q&as_qdr=a&as_nloc=winnipeg&scoring=r&output=rss&num=50&q="Harvey%20Smith"&geo=winnipeg).
 
@@ -93,7 +93,7 @@ Looks like the geo results are only Freep and Wpg Sun. The non-geo query has res
 * Council votes no to rapid transit referendum - Winnipeg Sun
 * Council votes to reform EPC selection - Winnipeg Free Press
 
-## Only in `geo=winnipeg` Results
+### Only in `geo=winnipeg` Results
 
 * Consultants defend report under grilling - Winnipeg Free Press
 * City to province: review audit - Winnipeg Free Press
@@ -101,7 +101,7 @@ Looks like the geo results are only Freep and Wpg Sun. The non-geo query has res
 * Gloves off over city hall audit - Winnipeg Free Press
 * Candidates register to run for city council - Winnipeg Free Press
 
-## Search for "Harvey Smith" without `geo=winnipeg`
+### Search for "Harvey Smith" without `geo=winnipeg`
 
 [Link to query](http://news.google.ca/news?ned=ca&hl=en&as_drrb=q&as_qdr=a&as_nloc=winnipeg&scoring=r&output=rss&num=50&q="Harvey%20Smith").
 
@@ -135,7 +135,7 @@ Looks like the geo results are only Freep and Wpg Sun. The non-geo query has res
 * Kolejne plotki o Dishonored 2 - gram.pl
 * Dishonored 2: un insider svela numerosi dettagli - Games.it
 
-##Only in Non-`geo=winnipeg` Results
+###Only in Non-`geo=winnipeg` Results
 
 * Dishonored 2 Rumors Suggest New Protagonist, Time Setting - SegmentNext
 * Top 25 Xbox 360 Games - Game Informer
