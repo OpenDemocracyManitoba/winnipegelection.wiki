@@ -6,7 +6,7 @@ The [WinnipegElection.ca](http://winnipegelection.ca) website is static enough i
 
     caches_page :index, :mayor, :council
 
-This added file-based caching for the index, mayor and council actions/views. When caching was enabled for a specific page the Rails stack wouldn't be hit at all, the cached file would just be served directly from the project's /public folder. Unfortunately, Rails 4 no longer supports page caching, and while page caching is currently supported in a gem ([actionpack-page_caching](https://github.com/rails/actionpack-page_caching)) support for is limited to Rails 4.1.
+This one adds file-based caching for the index, mayor and council actions/views. Once a page was cached the Rails stack wouldn't be hit at all, the cached file would just be served directly from the project's /public folder. Unfortunately, Rails 4 no longer supports page caching, and while page caching is currently supported in a gem ([actionpack-page_caching](https://github.com/rails/actionpack-page_caching)) support for is limited to Rails 4.1.
 
 There are a number of other methods to cache with Rails. However, most of these are memory based and any that are optimised for performance require running another layer between your server and client.
 
