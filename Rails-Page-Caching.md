@@ -2,7 +2,15 @@ Research by [Rob Ring](http://www.linkedin.com/in/robring).
 
 ## Overview
 
-There are a few different methods to cache with Rails. However, most of these are memory based and any that are optimised for performance require running another layer between your server and client. Rails 4  also no longer supports page caching, and while page caching is currently supported in a gem ([actionpack-page_caching](https://github.com/rails/actionpack-page_caching)) support for is limited to Rails 4.1. [Rack::Cache](https://rtomayko.github.io/rack-cache/) is built into Rails and offers caching through a file-store. Combined with [conditional GET support](http://guides.rubyonrails.org/caching_with_rails.html#conditional-get-support), this approach is the simplest approach to file-based caching, but is not optimised for performance. Based on the requirements, Rack:Cache using conditional GET support is suggested for the ODM sites.
+The [WinnipegElection.ca](http://winnipegelection.ca) website is static enough in content that it can be heavily cache. In this past this was done using page caching in our Rails controllers, like this:
+
+    caches_page :index, :mayor, :council
+
+This added file-based caching for the index, mayor and council actions/views. When caching was enabled for a specific page the Rails stack wouldn't be hit at all, the cached file would just be served directly from the project's /public folder. Unfortunately, Rails 4 no longer supports page caching, and while page caching is currently supported in a gem ([actionpack-page_caching](https://github.com/rails/actionpack-page_caching)) support for is limited to Rails 4.1.
+
+There are a number of other methods to cache with Rails. However, most of these are memory based and any that are optimised for performance require running another layer between your server and client.
+
+[Rack::Cache](https://rtomayko.github.io/rack-cache/) is built into Rails and offers caching through a file-store. Combined with [conditional GET support](http://guides.rubyonrails.org/caching_with_rails.html#conditional-get-support), this approach is the simplest approach to file-based caching, but is not optimised for performance. Based on the requirements, Rack:Cache using conditional GET support is suggested for the ODM sites.
 
 ## Alternatives
 
@@ -40,5 +48,9 @@ Note that the cache will grow until the disk is full unless you periodically cle
 
 [A spreadsheet of sample HTTP Header outputs for the three Conditional GET approaches described above](http://goo.gl/I32vGd).
 
+## Resources
+
+* [Rack-Cache on Rails 3 – the unadvertised caching option](http://blog.tonycode.com/archives/418)
+* [Advanced Caching Strategies - Part 1](http://hawkins.io/2012/07/advanced_caching_part_1-caching_strategies/)
 
 
