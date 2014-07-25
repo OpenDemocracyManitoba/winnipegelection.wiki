@@ -1,3 +1,5 @@
+Monit report written by [Jeffrey Fulton](https://twitter.com/jeffreyfultonca).
+
 ## Types of Monitoring Available
 
 * Site is live.
