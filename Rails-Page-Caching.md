@@ -1,3 +1,5 @@
+Research by [Rob Ring](http://www.linkedin.com/in/robring).
+
 ## Overview
 
 There are a few different methods to cache with Rails. However, most of these are memory based and any that are optimised for performance require running another layer between your server and client. Rails 4  also no longer supports page caching, and while page caching is currently supported in a gem ([actionpack-page_caching](https://github.com/rails/actionpack-page_caching)) support for is limited to Rails 4.1. [Rack::Cache](https://rtomayko.github.io/rack-cache/) is built into Rails and offers caching through a file-store. Combined with [conditional GET support](http://guides.rubyonrails.org/caching_with_rails.html#conditional-get-support), this approach is the simplest approach to file-based caching, but is not optimised for performance. Based on the requirements, Rack:Cache using conditional GET support is suggested for the ODM sites.
