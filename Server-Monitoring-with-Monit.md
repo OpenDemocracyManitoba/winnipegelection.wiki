@@ -1,4 +1,4 @@
-Monit report written by [Jeffrey Fulton](https://twitter.com/jeffreyfultonca).
+Researched by [Jeffrey Fulton](https://twitter.com/jeffreyfultonca).
 
 ## Types of Monitoring Available
 
