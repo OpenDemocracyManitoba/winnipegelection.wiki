@@ -2,7 +2,9 @@ Researched by [Jeffrey Fulton](https://twitter.com/jeffreyfultonca).
 
 ## Monit
 
-[Monit](http://mmonit.com/monit/). Easy, proactive monitoring of processes, programs, files, directories, filesystems and hosts.
+Easy, proactive monitoring of processes, programs, files, directories, filesystems and hosts.
+
+[Official Monit Website](http://mmonit.com/monit/). 
 
 ## Types of Monitoring Available
 
