@@ -7,7 +7,7 @@ We manage our projects and tasks using [Trello](http://trello.com). Trello/[Kanb
 
 Projects are defined as a single card with a to-do list embedded. 
 
-* Start a new project by assigning yourself a card from the "Up For Grabs" lane.
+* Start a new project by assigning yourself a card from the *Up For Grabs* lane.
 * When you are working on a project, move it to the *Doing* lane. 
 * When you complete a project, move it to the *Done* lane.
 * You should only ever be *Doing* one thing at a time.
