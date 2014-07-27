@@ -3,11 +3,20 @@ We manage our projects and tasks using [Trello](http://trello.com). Trello/[Kanb
 1. Visualize our work
 2. [Limit our Work-in-Progress](http://leankit.com/blog/2014/03/limiting-work-in-progress/)
 
-## Our Trello Workflow
+## Project Card Workflow
 
-* When you are working on a task, move it to the *Doing* column. 
-* When you complete a task, move it to the *Done* column.
+Projects are defined as a single card with a to-do list embedded. 
+
+* When you are working on a project, move it to the *Doing* column. 
+* When you complete a project, move it to the *Done* column.
 * You should only ever be *Doing* one thing at a time.
+
+## Additional Project Tasks
+
+As you work on your projects new sub-tasks will arise. 
+
+* **For small sub-tasks** add a new to-do item to the project card.
+* **For large sub-tasks** create a new card in the "Up For Grabs" lane and assign it to yourself *or another team member*.
 
 ## Additional Cards
 
