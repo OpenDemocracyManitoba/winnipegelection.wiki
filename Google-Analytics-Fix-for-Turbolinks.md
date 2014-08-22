@@ -1,6 +1,6 @@
 Rails 4 apps use [Turbolinks](https://github.com/rails/turbolinks) by default. This means that links on the site don't trigger a full page load, instead AJAX is used to only refresh the `<body>` contents. 
 
-With the Google Analytics tracker Javascript within the `<body>`, each clicked link was being registered, however the new page path and title were not being set. For browsers that support Turbolinks this meant the entry title/location/path were being re-used for every link visited.
+The Google Analytics Javascript is in the `<body>` so each clicked link was being registered, however the correct page path and title were not being set. For browsers that support Turbolinks the user's entry page title/location/path were being re-used for every link visited.
 
 The fix was to override the `title`, `location` and `page` properties when sending a Google analytics `pageview` event.
 
@@ -15,3 +15,5 @@ We now do:
     ga('send', 'pageview', { "title": document.title, 
                              "location": page_location,
                              "page": page_path});
+
+I found a number of other fixes the web that involved registering an event on the Turbolinks `page:change` event. I'm able to get away with a much simpler fix since the Google Analytics Javascript is being re-run with every Turbolink fetched.
