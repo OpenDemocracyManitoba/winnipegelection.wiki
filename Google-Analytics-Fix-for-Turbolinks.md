@@ -20,7 +20,7 @@ We now do:
                              "location": page_location,
                              "page": page_path});
 
-This way the newly fetched title, location and path are correctly set both when visiting for the first time and when visiting a Turbolink.
+This way the newly fetched title, location and path are correctly set both when visiting for the first time and when visiting a Turbolink. See [Google Analytics Page Tracking Docs](https://developers.google.com/analytics/devguides/collection/analyticsjs/pages) for more details.
 
 ## Other Fixes Found Online
 
