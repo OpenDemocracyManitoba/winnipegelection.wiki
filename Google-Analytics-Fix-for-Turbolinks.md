@@ -4,7 +4,7 @@ Our Google Analytics Javascript is in the page `<body>`, so each clicked link wa
 
 The fix was to override the `title`, `location` and `page` properties when sending a Google analytics `pageview` event.
 
-In the Google tracking location (within the Application Layout), instead of:
+In the Google tracking location (within the [Application Layout](https://github.com/OpenDemocracyManitoba/winnipegelection/blob/master/app/views/layouts/application.html.slim)), instead of:
 
     ga('send', 'pageview');
 
