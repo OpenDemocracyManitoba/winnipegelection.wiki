@@ -4,7 +4,7 @@ Our Google Analytics Javascript is in the page `<body>`, so each clicked link wa
 
 The fix was to override the `title`, `location` and `page` properties when sending a Google analytics `pageview` event.
 
-In the Google tracking location (within the [Application Layout](https://github.com/OpenDemocracyManitoba/winnipegelection/blob/master/app/views/layouts/application.html.slim)), instead of:
+In the Google Analytics Javascript (found within the [Application Layout](https://github.com/OpenDemocracyManitoba/winnipegelection/blob/master/app/views/layouts/application.html.slim)), instead of:
 
     ga('send', 'pageview');
 
@@ -16,4 +16,6 @@ We now do:
                              "location": page_location,
                              "page": page_path});
 
-I found a number of other fixes the web that involved registering an event on the Turbolinks `page:change` event. I'm able to get away with a much simpler fix since the Google Analytics Javascript is being re-run with every Turbolink fetched.
+This way the newly fetched title, location and path are correctly set both when visiting for the first time and when visiting a Turbolink.
+
+I found a number of other fixes the web that involved registering an event on the Turbolinks `page:change` event to send the Google the `pageview`. I'm able to get away with a much simpler fix since the Google Analytics Javascript is being re-run with every Turbolink fetched.
