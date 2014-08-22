@@ -1,5 +1,6 @@
 ## Technical Documentation
 
+* [Jobs Automated with Cron](https://github.com/OpenDemocracyManitoba/winnipegelection/wiki/Jobs-Automated-Using-Cron)
 * [Server Monitoring with Monit](https://github.com/OpenDemocracyManitoba/winnipegelection/wiki/Server-Monitoring-with-Monit)
 * [Page Caching in Rails 4](https://github.com/OpenDemocracyManitoba/winnipegelection/wiki/Rails-Page-Caching)
 * [Google News RSS Scraping](https://github.com/OpenDemocracyManitoba/winnipegelection/wiki/Google-News-RSS-Scraping)
