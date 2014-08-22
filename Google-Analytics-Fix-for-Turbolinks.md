@@ -24,4 +24,6 @@ This way the newly fetched title, location and path are correctly set both when 
 
 ## Other Fixes Found Online
 
-I found a number of other fixes the web that involved registering an event on the Turbolinks `page:change` event to send the Google the `pageview`. ([One such fix](https://railsapps.github.io/rails-google-analytics.html).) I'm able to get away with a much simpler fix since the Google Analytics Javascript is being re-run with every Turbolink fetched.
+I found a number of other fixes the web that involved registering an event on the Turbolinks `page:change` event to send the Google the `pageview`. ([One such fix](https://railsapps.github.io/rails-google-analytics.html).) 
+
+I'm able to get away with a much simpler fix since the Google Analytics Javascript is being re-run with every Turbolink fetched.
