@@ -12,4 +12,6 @@ We now do:
 
     var page_location = location.href.split('#')[0];
     var page_path = window.location.pathname; 
-    ga('send', 'pageview', {"title": document.title, "location": page_location, "page": page_path});
+    ga('send', 'pageview', { "title": document.title, 
+                             "location": page_location,
+                             "page": page_path});
