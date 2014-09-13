@@ -1,22 +1,20 @@
 ##Cloning a Database on a Single Machine
 
-    CREATE DATABASE new_clone WITH TEMPLATE old_database;
+[This should clone the database](http://alexharvey.eu/database/postgresql/quickly-copy-a-postgresq-database/):
 
-That should clone the database, might want to do a backup first to make sure.  That has to be done from the postgres command line.  And then to copy the pictures and what not over, just do
+    $ sudo -u postgres pg_dump -Fc winnipegelection_production > WEProduction.dump
 
-    cp -R /path/to/source /path/to/destination
-
-If that database clone doesn't work, could try [this more verbose version](http://alexharvey.eu/database/postgresql/quickly-copy-a-postgresq-database/):
-
-    $ sudo -u postgres pg_dump -Fc coolProject > coolProject.dump
+Only required if the development db doesn't already exist:
     $ sudo -u postgres psql
     
     psql (8.4.8)
     Type "help" for help.
     postgres=# create database coolProjectClone;
     postgres=# q
-    
-    $ sudo -u postgres pg_restore -d coolProjectClone coolProject.dump
+
+Overwrite the dev db with the production dump:
+
+    $ sudo -u postgres pg_restore -n public -c -1 -d winnipegelection_development WEProduction.dump
 
 If you get errors about active users, according to [this link](http://stackoverflow.com/questions/876522/creating-a-copy-of-a-database-in-postgres) you can kill them with this command.
 
@@ -27,5 +25,8 @@ If you get errors about active users, according to [this link](http://stackoverf
     /* CLONE DATABASE TO NEW ONE(TARGET_DB) */
     CREATE DATABASE TARGET_DB WITH TEMPLATE SOURCE_DB OWNER USER_DB;
 
-
 **Remember** to change SOURCE_DB to the db that you're copying.  
+
+##Image Cloings
+
+    cp -R /path/to/source /path/to/destination
