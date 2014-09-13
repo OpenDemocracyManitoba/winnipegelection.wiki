@@ -5,8 +5,8 @@
     $ sudo -u postgres pg_dump -Fc winnipegelection_production > WEProduction.dump
 
 Only required if the development db doesn't already exist:
+
     $ sudo -u postgres psql
-    
     psql (8.4.8)
     Type "help" for help.
     postgres=# create database coolProjectClone;
@@ -27,6 +27,20 @@ If you get errors about active users, according to [this link](http://stackoverf
 
 **Remember** to change SOURCE_DB to the db that you're copying.  
 
-##Image Cloings
+##Image Cloning
 
-    cp -R /path/to/source /path/to/destination
+Before any of these commands ensure you are in the dev public folder:
+
+    cd /var/www/winnipegelection/development/public
+
+Backup the existing dev images:
+
+    mv uploads uploads_old
+
+Delete the existing image folder:
+
+    rm -rf uploads
+
+Recursively copy the production folder:
+
+    cp -R /var/www/winnipegelection/production/public/uploads/ .
