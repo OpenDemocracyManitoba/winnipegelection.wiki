@@ -6,7 +6,7 @@
 
 ## Project Git Workflow
 
-* You watch the upstream commit log and pull commits from upstream master into your project branch.
+* You watch the upstream commit log and [pull commits from upstream master](http://robots.thoughtbot.com/keeping-a-github-fork-updated) into your project branch.
 * You commit to your branch often and your commit messages accurately describe your progress.
 
 ## Project Completion
