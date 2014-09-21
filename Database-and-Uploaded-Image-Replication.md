@@ -37,10 +37,6 @@ Backup the existing dev images:
 
     mv uploads uploads_old
 
-Delete the existing image folder:
-
-    rm -rf uploads
-
 Recursively copy the production folder:
 
     cp -R /var/www/winnipegelection/production/public/uploads/ .
