@@ -11,6 +11,6 @@
 
 ## Project Completion
 
-* Your project is complete when all new project specs are passing.
+* Your project is complete when all new project specs are passing and there are no Rubocop infractions. (Run `bundle exec guard' from the command line. Hitting enter runs all specs.)
 * Upstream merge is done via a [Github Pull Request](https://help.github.com/articles/using-pull-requests).
 * Pull request comment links to associated [Trello](http://trello.com) project card.
