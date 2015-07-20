@@ -1,4 +1,4 @@
-## ManitobaElection.ca Search URL String
+## Old ManitobaElection.ca Search URL String
 
     'http://news.google.ca/news?pz=1&cf=all&ned=ca&hl=en&as_maxm=3&q=' +
     '"Candidate Name" location:winnipeg' +
