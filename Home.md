@@ -7,6 +7,7 @@
 * [Rails Codebase (Re)Deployment](https://github.com/OpenDemocracyManitoba/winnipegelection/wiki/Rails-(Re)Deployment)
 * [Database and Uploaded Image Replication]
 (https://github.com/OpenDemocracyManitoba/winnipegelection/wiki/Database-and-Uploaded-Image-Replication)
+* [Google Analytics Fix for Turbolinks](https://github.com/OpenDemocracyManitoba/winnipegelection/wiki/Google-Analytics-Fix-for-Turbolinks)
 
 ## Project Management
 
